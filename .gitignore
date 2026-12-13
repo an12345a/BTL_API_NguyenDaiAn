@@ -1,0 +1,17 @@
+## .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userprefs
+*.rsuser
+.idea/
+*.swp
+TestResults/
+[Dd]ebug/
+[Rr]elease/
+*.log
+appsettings.Development.json
+.env
+.DS_Store
